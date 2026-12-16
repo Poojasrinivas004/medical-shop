@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Gallery - HealthCare Medicals</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #eaf7f5;
+        }
+
+        .navbar {
+            background-color: #087f8c;
+        }
+
+        .navbar-brand, .nav-link {
+            color: white !important;
+        }
+
+        .gallery-img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .gallery-img:hover {
+            transform: scale(1.05);
+        }
+
+        .gallery-card {
+            background-color: white;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #ccc;
+        }
+
+        footer {
+            background-color: #07545c;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+            <img src="https://cdn-icons-png.flaticon.com/512/822/822143.png"
+                 alt="Medical Logo"
+                 width="45"
+                 height="45"
+                 class="me-2">
+            MedPlus
+        </a>
+
+        <button class="navbar-toggler bg-light" type="button"
+        data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="product.html">Product</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+    </div>
+</nav>
+<div class="container my-5">
+
+    <h1 class="text-center text-success">Medical Products Gallery</h1>
+
+    <p class="text-center mb-5">
+        Explore our healthcare and medical products.
+    </p>
+
+    <div class="row g-4">
+
+        <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="gallery-card text-center">
+                <img src="https://images.unsplash.com/photo-1607619056574-7b8d3ee536b2?w=500"
+                class="gallery-img" alt="Tablets">
+                <h5 class="mt-3">Tablets</h5>
+            </div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="gallery-card text-center">
+                <img src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=500"
+                class="gallery-img" alt="Capsules">
+                <h5 class="mt-3">Capsules</h5>
+            </div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="gallery-card text-center">
+                <img src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=500"
+                class="gallery-img" alt="Medicine bottles">
+                <h5 class="mt-3">Medicine Bottles</h5>
+            </div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="gallery-card text-center">
+                <img src="https://images.unsplash.com/photo-1550572017-edd951b55104?w=500"
+                class="gallery-img" alt="Medical supplies">
+                <h5 class="mt-3">Medical Supplies</h5>
+            </div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="gallery-card text-center">
+                <img src="https://images.unsplash.com/photo-1603398938378-e54eab446dde?w=500"
+                class="gallery-img" alt="Sanitizer">
+                <h5 class="mt-3">Sanitizer</h5>
+            </div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="gallery-card text-center">
+                <img src="https://images.unsplash.com/photo-1583947581924-860bda6a26df?w=500"
+                class="gallery-img" alt="Medical gloves">
+                <h5 class="mt-3">Medical Gloves</h5>
+            </div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="gallery-card text-center">
+                <img src="https://images.unsplash.com/photo-1584634731339-252c581abfc5?w=500"
+                class="gallery-img" alt="Face masks">
+                <h5 class="mt-3">Face Masks</h5>
+            </div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="gallery-card text-center">
+                <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=500"
+                class="gallery-img" alt="Medical equipment">
+                <h5 class="mt-3">Medical Equipment</h5>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<footer class="text-white py-4" style="background-color:#8ca9ac;">
+    <div class="container">
+        <div class="row text-center text-md-start">
+
+            
+            <div class="col-md-3 mb-3">
+                <h4>MedPlus</h4>
+                <p>Your Health is Our Priority!</p>
+                <p>Providing quality healthcare products
+                and medical supplies for everyone.</p>
+            </div>
+
+            
+            <div class="col-md-3 mb-3">
+                <h5>Quick Links</h5>
+                <ul class="list-unstyled">
+                    <li><a href="index.html" class="text-white text-decoration-none">Home</a></li>
+                    <li><a href="about.html" class="text-white text-decoration-none">About Us</a></li>
+                    <li><a href="contact.html" class="text-white text-decoration-none">Contact Us</a></li>
+                </ul>
+            </div>
+
+            
+            <div class="col-md-3 mb-3">
+                <h5>Our Services</h5>
+                <ul class="list-unstyled">
+                    <li>Medicine Enquiries</li>
+                    <li>Healthcare Products</li>
+                    <li>Medical Supplies</li>
+                    <li>Customer Support</li>
+                </ul>
+            </div>
+
+            <!-- Contact Details -->
+            <div class="col-md-3 mb-3">
+                <h5>Contact Us</h5>
+                <p>Main Road, Dharmapuri</p>
+                <p>+91 8015162754</p>
+                <p>✉healthcare@gmail.com</p>
+                <p>Mon - Sat: 9 AM - 9 PM</p>
+            </div>
+
+        </div>
+
+        <hr class="border-light">
+
+        
+        <div class="text-center">
+            <p class="mb-1">Follow Us: 
+                <a href="#" class="text-white">Facebook</a> |
+                <a href="#" class="text-white">Instagram</a> |
+                <a href="#" class="text-white">Twitter</a>
+            </p>
+
+            <p class="mb-0">
+                © 2026 MedPlus. All Rights Reserved.
+            </p>
+        </div>
+
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
